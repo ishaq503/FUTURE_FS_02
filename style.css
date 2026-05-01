@@ -1,0 +1,41 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #f4f4f4;
+}
+
+.form {
+    margin: 20px;
+}
+
+input, select {
+    padding: 10px;
+    margin: 5px;
+}
+
+button {
+    padding: 10px;
+    background: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+li {
+    background: white;
+    margin: 10px auto;
+    padding: 10px;
+    width: 50%;
+    border-radius: 5px;
+}
+
+/* ✅ FIX: Remove bullet points */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+.delete {
+    background: red;
+    margin-left: 10px;
+}
